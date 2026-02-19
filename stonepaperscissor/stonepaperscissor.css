@@ -1,0 +1,89 @@
+*{
+    padding: 0;  
+    margin: 0;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+body { 
+    background-image: url(illustration-anime-city.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover; 
+}
+
+
+    
+#header1 { 
+    background-color: black;
+    color: white;
+    height: 5rem;
+    line-height: 5rem;
+    background-image: url(illustration-anime-city.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover; 
+}
+
+.choice{
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.choice:hover{
+    cursor: pointer;
+    background-color: #081b31;
+}
+
+.choice{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    margin-top: 3rem;
+    font-size: 2rem;
+
+}
+
+.score-board {
+    display: flex;
+    justify-content: center; 
+    font-size: 2rem;
+    margin-top: 3rem;
+    gap: 5rem;
+    color: rgba(0, 255, 255, 0.704);
+}
+
+.msg-container {
+    margin-top: 2rem;
+}
+
+#user-score,
+#comp-score {
+    font-size: 4rem;
+}
+
+#msg {
+    background-color: #091b31;
+    color: fff;
+    font-size: 2rem;
+    display: inline-block;
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    background-image: url(Galaxy-background.jpg);
+    background-attachment: fixed; 
+    background-size: cover;
+}
+ 

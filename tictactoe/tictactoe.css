@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: deepskyblue;
+    text-align: center; 
+    background-image: url(one-piece-zoro-glowing-swordsman-desktop-wallpaper.jpg); 
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.container{
+    height: 70vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+}
+
+#h1{
+    font-size: 70px;
+    color: rgba(0, 153, 255, 0.968);
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box {
+    background-image: url(pokemon-charizard-flame-power-desktop-wallpaper.jpg); 
+    background-attachment: ;
+    background-repeat: repeat;
+    background-size: cover;    
+    height: 18vmin;
+    width: 18vmin; 
+     /*margin-top: 2px;    we can use gap instead of this
+    margin-bottom: 2px; */
+    box-shadow: 0 0 1rem rgba(0,0,0,0.3);
+    color: greenyellow; 
+    background-color: #ffffc7;
+    font-size: 8vmin;
+    gap: 1.5;
+    border-radius: 1rem;
+    border: none;
+}
+
+#reset-btn {
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: white;
+    color: rgba(255, 255, 255, 0.518);
+    border-radius: 1rem;
+    border: none;
+    background-image: url(fantasy-style-galaxy-background.jpg); 
+    background-attachment: ;
+    background-repeat: repeat;
+    background-size: cover;    
+}
+
+#new-btn {
+    padding: 1.25rem;
+    font-size: 1.25rem;
+    background-color: white;
+    color: black;
+    border-radius: 1rem;
+    border: none; 
+    background-image: url(fantasy-style-galaxy-background.jpg); 
+    background-attachment: ;
+    background-repeat: repeat;
+    background-size: cover;      
+}
+
+#msg{
+    color: #ffffc7;
+    font-size: 8vmin;
+}
+
+.msg-container {
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.hide {
+    display: none;
+}
+
